@@ -31,8 +31,8 @@ execute from /opt/shrine
 ./sign-cert.sh <host-name-to-sign> #correspond to file in /opt/cert/<host-to-sign>.csr
 ```
 
-The resulting signed certificate is availabe with the shrine-hub-ca.crt at /opt/cert/<host-to-sign>-signed.csr, they are available outside the container at SHRINEDocker/shrine/cert/
+The resulting signed certificate is availabe with the `shrine-hub-ca.crt` at `/opt/cert/<host-to-sign>-signed.csr`, they are available outside the container at `SHRINEDocker/shrine/cert/`
 
 Send these two crt files back to the node adminitrator
 
-The node as been added as a downstreamnode in the ```bash /opt/shrine/tomcat/lib/shrine.conf''' file. You can change the human readable name (it has been set to the host name by default)
+The node as been added as a `downstreamnode` in the `/opt/shrine/tomcat/lib/shrine.conf` file. You can change the human readable name (it has been set to the host name by default)
