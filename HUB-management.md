@@ -13,11 +13,6 @@ execute from /opt/shrine
 ```
 Answer all the asked questions
 
-## Copy /opt/shrine/demoCa/cacert.pem /opt/cert/shrine-hub-ca.crt 
-```bash
-cp /opt/shrine/demoCa/cacert.pem /opt/cert/shrine-hub-ca.crt 
-```
-
 # Signing a csr
 ## Copy csr and <host-to-sign>_HTTPS.crt into SHRINEDocker/shrine/cert/
 
