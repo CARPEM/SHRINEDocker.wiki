@@ -35,4 +35,4 @@ The resulting signed certificate is availabe with the shrine-hub-ca.crt at /opt/
 
 Send these two crt files back to the node adminitrator
 
-The node as been added as a downstreamnode in the `bash /opt/shrine/tomcat/lib/shrine.conf' file. You can change the human readable name (it has been set to the host name by default)
+The node as been added as a downstreamnode in the ```bash /opt/shrine/tomcat/lib/shrine.conf''' file. You can change the human readable name (it has been set to the host name by default)
