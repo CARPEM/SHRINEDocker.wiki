@@ -34,13 +34,14 @@ Send these two crt files back to the node adminitrator
 
 The node as been added as a `downstreamnode` in the `/opt/shrine/tomcat/lib/shrine.conf` file. You can change the human readable name (it has been set to the host name by default)
 
-####Re-sign certificate for a known host
+###Re-sign certificate for a known host
 If you need to re-sign known host (i.e. certificat expiration) it is necessary to suppress corresponding keytool alias before signing cert.
-## Enter into the shrine container
+
+1. Enter into the shrine container
 ```bash
 sudo docker-compose exec shrine /bin/bash
 ```
-####execute from /opt/shrine
+2. Execute from /opt/shrine
 ```bash
 keytool -delete -v -alias <hostname> -keystore shrine.keystore
 keytool -delete -v -alias <hostname>_HTTP -keystore shrine.keystore
