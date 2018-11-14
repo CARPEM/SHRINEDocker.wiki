@@ -53,8 +53,11 @@ sudo docker-compose exec shrine /bin/bash
 ```bash
 ./import-cert.sh
 ```
+
 ## Restart shrine and hub containers
+```bash
 sudo docker-compose restart shrine hub
+```
 
 You should be able to query your own shrine instance.
 
