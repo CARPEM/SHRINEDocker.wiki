@@ -15,7 +15,7 @@ Then you can follow the readme file for installation instruction.
 # Post installation settings
 At the end you will obtain a shrine node and a hub (shrine container and hub container). In order to connect them you need init the hub certificate authority and perform the certificate exchange.
 
-## Copy shrine node certificate to the hub 
+## Copy shrine node certificate to the hub 
 ```bash
 sudo cp shrine/cert/shrine/shrinelocal.csr shrine/cert/hub/
 sudo cp shrine/cert/shrine/shrinelocal_HTTPS.cer shrine/cert/hub/
