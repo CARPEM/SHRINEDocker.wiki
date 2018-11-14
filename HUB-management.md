@@ -49,7 +49,7 @@ sudo cp shrine/cert/hub/shrine-hub-https-ca.crt shrine/cert/shrine/
 ```bash
 sudo docker-compose exec shrine /bin/bash
 ```
-## Import the certificates
+## Import the certificates
 ```bash
 ./import-cert.sh
 ```
