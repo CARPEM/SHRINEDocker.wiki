@@ -2,15 +2,15 @@
 If you need to setup a shrine hub, the corresponding container must be added to the stack.
 The corresponding docker-compose file is called docker-compose-hub.yml
 
-Two Additional steps must be done before installation:
-1.  Rename docker-compose file 
+For this reason you *Must use the -f option of docker compose for every interaction with the stack*
 ```bash
-mv docker-compose.yml docker-compose.yml.bkp
-mv docker-compose-hub.yml docker-compose.yml
+sudo docker-compose -f docker-compose-hub.yml up
+sudo docker-compose -f docker-compose-hub.yml exec shrine /bin/bash
 ```
-2. update secrets.txt set ```IS_HUB=true```
 
-Then you can follow the [readme](https://github.com/CARPEM/SHRINEDocker#purpose-and-context) file for installation instruction (until the Manage certificates section starts).
+Secondly you need to update secrets.txt and set ```IS_HUB=true```
+
+Then you can follow the [readme](https://github.com/CARPEM/SHRINEDocker#purpose-and-context) file for installation instruction *Except that you should add -f option to docker compose* (until the Manage certificates section starts).
 
 # Post installation settings
 At the end you will obtain a shrine node and a hub (shrine container and hub container). In order to connect them you need init the hub certificate authority and perform the certificate exchange.
@@ -22,7 +22,7 @@ sudo cp shrine/cert/shrine/shrinelocal_HTTPS.cer shrine/cert/hub/
 ```
 ## Enter into the hub container
 ```bash
-sudo docker-compose exec hub /bin/bash
+sudo docker-compose -f docker-compose-hub.yml exec hub /bin/bash
 ```
 ## Create a new certification certificate
 execute from /opt/shrine
@@ -47,7 +47,7 @@ sudo cp shrine/cert/hub/shrine-hub-https-ca.crt shrine/cert/shrine/
 
 ## Enter into the shrine container 
 ```bash
-sudo docker-compose exec shrine /bin/bash
+sudo docker-compose -f docker-compose-hub.yml exec shrine /bin/bash
 ```
 ## Import the certificates
 ```bash
@@ -56,7 +56,7 @@ sudo docker-compose exec shrine /bin/bash
 
 ## Restart shrine and hub containers
 ```bash
-sudo docker-compose restart shrine hub
+sudo docker-compose -f docker-compose-hub.yml restart shrine hub
 ```
 
 You should be able to query your own shrine instance.
@@ -64,9 +64,9 @@ You should be able to query your own shrine instance.
 # Signing a csr
 ## Copy csr and <host-to-sign>_HTTPS.crt into SHRINEDocker/shrine/cert/hub/
 
-## Enter into the shrine container
+## Enter into the hub container
 ```bash
-sudo docker-compose exec shrine /bin/bash
+sudo docker-compose -f docker-compose-hub.yml exec hub /bin/bash
 ```
 ## sign the csr
 execute from /opt/shrine
@@ -87,7 +87,7 @@ If you need to re-sign known host (i.e. certificat expiration) it is necessary t
 
 1. Enter into the shrine container
 ```bash
-sudo docker-compose exec shrine /bin/bash
+sudo docker-compose -f docker-compose-hub.yml exec hub /bin/bash
 ```
 2. Execute from /opt/shrine
 ```bash
