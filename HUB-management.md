@@ -10,7 +10,7 @@ mv docker-compose-hub.yml docker-compose.yml
 ```
 2. update secrets.txt set ```IS_HUB=true```
 
-Then you can follow the https://github.com/CARPEM/SHRINEDocker#purpose-and-context readme file for installation instruction.
+Then you can follow the [readme](https://github.com/CARPEM/SHRINEDocker#purpose-and-context) file for installation instruction (stop just before certificate exchange).
 
 # Post installation settings
 At the end you will obtain a shrine node and a hub (shrine container and hub container). In order to connect them you need init the hub certificate authority and perform the certificate exchange.
