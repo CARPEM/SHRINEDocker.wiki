@@ -31,7 +31,7 @@ execute from /opt/shrine
 ```
 Answer all the asked questions
 
-## Sign shrine node certificate
+## Sign shrine node certificate
 execute from /opt/shrine
 ```bash
 ./sign-cert.sh
