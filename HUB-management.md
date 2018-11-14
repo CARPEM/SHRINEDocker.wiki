@@ -2,7 +2,7 @@
 If you need to setup a shrine hub, the corresponding container must be added to the stack.
 The corresponding docker-compose file is called docker-compose-hub.yml
 
-Steps must be done before installation:
+Two Additional steps must be done before installation:
 1.  Rename docker-compose file 
 ```bash
 mv docker-compose.yml docker-compose.yml.bkp
@@ -10,7 +10,7 @@ mv docker-compose-hub.yml docker-compose.yml
 ```
 2. update secrets.txt set ```IS_HUB=true```
 
-Then you can follow the readme file for installation instruction.
+Then you can follow the https://github.com/CARPEM/SHRINEDocker#purpose-and-context readme file for installation instruction.
 
 # Post installation settings
 At the end you will obtain a shrine node and a hub (shrine container and hub container). In order to connect them you need init the hub certificate authority and perform the certificate exchange.
