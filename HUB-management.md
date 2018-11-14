@@ -2,7 +2,7 @@
 If you need to setup a shrine hub, the corresponding container must be added to the stack.
 The corresponding docker-compose file is called docker-compose-hub.yml
 
-In order to indicate this file usage two steps must be done:
+Steps must be done before installation:
 1.  Rename docker-compose file 
 ```bash
 mv docker-compose.yml docker-compose.yml.bkp
