@@ -4,6 +4,7 @@ The corresponding docker-compose file is called docker-compose-hub.yml
 
 For this reason you **Must use the -f option of docker compose for every interaction with the stack**
 ```bash
+#examples of docker-compose commands for a hub deployment
 sudo docker-compose -f docker-compose-hub.yml up
 sudo docker-compose -f docker-compose-hub.yml exec shrine /bin/bash
 ```
