@@ -77,14 +77,14 @@ execute from /opt/shrine
 # <node-name> must be a simple character name [A-Z] only without spaces (identifies the node for result output if it fails)
 ```
 
-The resulting signed certificate is available with the `shrine-hub-ca.crt` and the `shrine-hub-https-ca.crt` at `/opt/cert/<host-to-sign>-signed.csr`, they are available outside the container at `SHRINEDocker/shrine/cert/hub/`
+The resulting signed certificate is available with the `shrine-hub-ca.crt` and the `shrine-hub-https-ca.crt` at `/opt/cert/<host-to-sign>-signed.crt`, they are available outside the container at `SHRINEDocker/shrine/cert/hub/`
 
 Send these three crt files back to the node adminitrator
 
 The node as been added as a `downstreamnode` in the `/opt/shrine/tomcat/lib/shrine.conf` file. You can change the human readable name.
 
 ### Re-sign certificate for a known host
-If you need to re-sign known host (i.e. certificat expiration) it is necessary to suppress corresponding keytool alias before signing cert.
+If you need to re-sign known hosts (i.e. certificat expiration) it is necessary to suppress corresponding keytool alias before signing cert.
 
 1. Enter into the shrine container
 ```bash
