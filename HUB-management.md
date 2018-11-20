@@ -14,7 +14,7 @@ Secondly you need to update secrets.txt and set ```IS_HUB=true```
 Then you can follow the [readme](https://github.com/CARPEM/SHRINEDocker#purpose-and-context) file for installation instruction **Except that you should add -f option to docker compose** (until the Manage certificates section starts).
 
 # Post installation settings
-At the end you will obtain a shrine node and a hub (shrine container and hub container). In order to connect them you need init the hub certificate authority and perform the certificate exchange.
+At the end you will obtain a shrine node and a hub (shrine container and hub container). In order to connect them you need init the hub certificate authority and perform the certificate exchange locally for your own shrine node.
 
 ## Copy shrine node certificate to the hub 
 ```bash
