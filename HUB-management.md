@@ -2,7 +2,7 @@
 If you need to setup a shrine hub, the corresponding container must be added to the stack.
 The corresponding docker-compose file is called docker-compose-hub.yml
 
-For this reason you **Must use the -f option of docker compose for every interaction with the stack**
+For this reason you **Must use the -f option of docker compose for every interactions with the stack**
 ```bash
 #examples of docker-compose commands for a hub deployment
 sudo docker-compose -f docker-compose-hub.yml up
