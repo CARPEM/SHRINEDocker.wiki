@@ -35,7 +35,7 @@ Answer all the asked questions
 ## Sign shrine node certificate
 execute from /opt/shrine
 ```bash
-./sign-cert.sh
+./sign-cert.sh shrinelocal
 exit #leave hub container
 ```
 
