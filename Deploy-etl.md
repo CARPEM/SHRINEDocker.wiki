@@ -30,6 +30,8 @@ A la racine du projet (hors des containers)
 ```
 
 ## Données
+**Les valeurs doivent respecter le format définis dans les le modèle OSIRIS ** [Voir le wiki](https://github.com/siric-osiris/OSIRIS/wiki)
+
  * Déposer les fichiers dans ./osirisDataLoader/data_to_load/
  ### Patient
  * Le fichier doit être nommé : OSIRIS_pivot_Patient.csv
