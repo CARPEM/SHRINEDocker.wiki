@@ -39,7 +39,7 @@ A la racine du projet (hors des containers)
  * Les colonnes doivent être nommées Patient_Id,Instance_Id,Patient_Gender,Patient_Ethnicity,Patient_BirthDate,Patient_DeathDate,Patient_ProviderCenterId,Patient_OriginCenterId,Patient_CauseOfDeath,Patient_LastNewsDate,Patient_LastNewsStatus
 
  ### TumorPathologyEvent
- * Le fichier doit être nommé : OSIRIS_pivot_TumorPathologyEvent
+ * Le fichier doit être nommé : OSIRIS_pivot_TumorPathologyEvent.csv
  * Le séparateur doit être la virgule
  * Les colonnes doivent être nommées : Patient_Id,Instance_Id,TumorPathologyEvent_Parent_Ref,TumorPathologyEvent_Type,TumorPathologyEvent_StartDate,TumorPathologyEvent_EndDate,TumorPathologyEvent_PerformanceStatus,TumorPathologyEvent_DiagnosisDate,TumorPathologyEvent_TopographyCode,TumorPathologyEvent_MorphologyCode,TumorPathologyEvent_G8,TumorPathologyEvent_HistologicalGradeType,TumorPathologyEvent_HistologicalGradeValue,TumorPathologyEvent_StadeType,TumorPathologyEvent_StadeValue,TumorPathologyEvent_Laterality
 ```bash
