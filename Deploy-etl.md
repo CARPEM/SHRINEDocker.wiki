@@ -20,7 +20,7 @@ sudo docker-compose restart shrine
 ```
 *Vérifier que la connexion avec le hub est toujours fonctionnelle (requête depuis shrine doit renvoyer une erreur de mapping pour votre noeuds)
 
-# Charger les donnée
+# Charger les données
 ## Métadonnées
 
 A la racine du projet (hors des containers)
