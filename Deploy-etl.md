@@ -41,8 +41,7 @@ A la racine du projet (hors des containers)
  ### TumorPathologyEvent
  * Le fichier doit être nommé : OSIRIS_pivot_TumorPathologyEvent
  * Le séparateur doit être la virgule
- * Les colonnes doivent être nommées : Patient_Id,Instance_Id,TumorPathologyEvent_ParentRef,TumorPathologyEvent_Type,TumorPathologyEvent_StartDate,TumorPathologyEvent_PerformanceStatus,TumorPathologyEvent_G8,TumorPathologyEvent_T,TumorPathologyEvent_N,TumorPathologyEvent_M,TumorPathologyEvent_TNMVersion,TumorPathologyEvent_TNMType,TumorPathologyEvent_HistologicalGradeType,TumorPathologyEvent_HistologicalGradeValue,TumorPathologyEvent_StadeType,TumorPathologyEvent_StadeValue,TumorPathologyEvent_DiagnosisDate,TumorPathologyEvent_TopographyCode,TumorPathologyEvent_MorphologyCode,TumorPathologyEvent_Laterality            
-
+ * Les colonnes doivent être nommées : Patient_Id,Instance_Id,TumorPathologyEvent_Parent_Ref,TumorPathologyEvent_Type,TumorPathologyEvent_StartDate,TumorPathologyEvent_EndDate,TumorPathologyEvent_PerformanceStatus,TumorPathologyEvent_DiagnosisDate,TumorPathologyEvent_TopographyCode,TumorPathologyEvent_MorphologyCode,TumorPathologyEvent_G8,TumorPathologyEvent_HistologicalGradeType,TumorPathologyEvent_HistologicalGradeValue,TumorPathologyEvent_StadeType,TumorPathologyEvent_StadeValue,TumorPathologyEvent_Laterality
 ```bash
 ./loadOsirisData.sh
 ```
