@@ -9,7 +9,7 @@ A la racine du projet (hors des containers)
 # Mettre à jour 
 
 * Sauver les certificats ==> Dans le docker shrine ```bash ./backup-cert.sh```                        
-* Supprimer shrine de la stack ```bash sudo docker-compose rm -f -s shrine```                        
+* Supprimer shrine de la stack ```sudo docker-compose rm -f -s shrine```                        
 ```bash
 sudo docker-compose build shrine                                                                           
 sudo docker-compose up -d                                                                                     
