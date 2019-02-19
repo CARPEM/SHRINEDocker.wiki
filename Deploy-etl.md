@@ -42,6 +42,15 @@ A la racine du projet (hors des containers)
  * Le fichier doit être nommé : OSIRIS_pivot_TumorPathologyEvent.csv
  * Le séparateur doit être la virgule
  * Les colonnes doivent être nommées : Patient_Id,Instance_Id,TumorPathologyEvent_Parent_Ref,TumorPathologyEvent_Type,TumorPathologyEvent_StartDate,TumorPathologyEvent_EndDate,TumorPathologyEvent_PerformanceStatus,TumorPathologyEvent_DiagnosisDate,TumorPathologyEvent_TopographyCode,TumorPathologyEvent_MorphologyCode,TumorPathologyEvent_G8,TumorPathologyEvent_HistologicalGradeType,TumorPathologyEvent_HistologicalGradeValue,TumorPathologyEvent_StadeType,TumorPathologyEvent_StadeValue,TumorPathologyEvent_Laterality
-```bash
+
+ ### Treatment
+ * Le fichier doit être nommé : OSIRIS_pivot_Treatment.csv
+ * Le séparateur doit être la virgule
+ * Les colonnes doivent être nommées : Patient_Id,Instance_Id,TumorPathologyEvent_Ref,Treatment_StartDate,Treatment_EndDate,Treatment_Type,Treatment_ActivityCode,Treatment_SurgeryNature,Treatment_SurgeryResectionQuality,Treatment_ClinicalTrialContext,Treatment_ClinicalTrialName,Treatment_ClinicalTrialId,Treatment_LineNumber
+
+ ### Drug
+ * Le fichier doit être nommé : OSIRIS_pivot_Drug.csv
+ * Le séparateur doit être la virgule
+ * Les colonnes doivent être nommées : Patient_Id,Instance_Id,Treatment_Ref,Drug_Code,Drug_Name```bash
 ./loadOsirisData.sh
 ```
