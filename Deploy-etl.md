@@ -51,6 +51,8 @@ A la racine du projet (hors des containers)
  ### Drug
  * Le fichier doit être nommé : OSIRIS_pivot_Drug.csv
  * Le séparateur doit être la virgule
- * Les colonnes doivent être nommées : Patient_Id,Instance_Id,Treatment_Ref,Drug_Code,Drug_Name```bash
+ * Les colonnes doivent être nommées : Patient_Id,Instance_Id,Treatment_Ref,Drug_Code,Drug_Name
+
+```bash
 ./loadOsirisData.sh
 ```
