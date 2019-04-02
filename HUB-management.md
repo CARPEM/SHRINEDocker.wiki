@@ -9,7 +9,7 @@ sudo docker-compose -f docker-compose-hub.yml up
 sudo docker-compose -f docker-compose-hub.yml exec shrine /bin/bash
 ```
 
-Secondly you need to update secrets.txt and set ```IS_HUB=true```
+Secondly you need to update secrets.txt and set ```IS_HUB=true``` and modify the ```SHRINE_HUB_PORT=6443``` or ```SHRINE_PORT=6443``` depending on your port-mapping in the docker-compose-hub.yml 
 
 Then you can follow the [readme](https://github.com/CARPEM/SHRINEDocker#purpose-and-context) file for installation instruction **Except that you should add -f option to docker compose** (until the Manage certificates section starts).
 
